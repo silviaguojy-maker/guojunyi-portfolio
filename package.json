@@ -1,0 +1,9 @@
+{
+  "scripts": {
+    "build": "vinext build"
+  },
+  "dependencies": {
+    "vinext": "latest"
+  },
+  "devDependencies": {}
+}
